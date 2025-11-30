@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyFirstPage</title>
+    <link rel="stylesheet" type="text/css" href="css/normalize.css">
+    <link rel="stylesheet" type="text/css" href="css/reset.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <!-- -->
+    <header class="header">
+        <div class="container">
+            <h1>My Header Here</h1>
+            <h2><small>And small sub header</small></h2>
+        </div>
+    </header>
+
+    <!-- Меню and LOGIN FORM-->
+    <nav class="page-navigation">
+        <div class="container">
+            <!-- Меню -->
+            <ul>
+                <li><a href="#">Home</a><!--<a href="#"> rinперлінки для переходу між сторінками--></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contacts</a></li>
+            </ul>
+
+            <!--LOGIN FORM-->
+            <form action="#" class="login">
+                <input type="text" placeholder="Login" required>
+                <input type="password" placeholder="Password" required>
+                <!--required форма не відправиться, якщо не заповнене-->
+                <input type="submit" value="Sign In">
+            </form>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <!--Частина з фото-->
+            <h2 class="collection-title">Image Collection <small>Visualize Quality</small></h2>
+
+            <div class="collections">
+                <div class="collection-item-outer">
+                    <div class="collection-item">
+                        <img src="images/profile.jpg" alt="List picture">
+                        <div class="collection-text">
+                            <h3>List Element Item List Element Item List Element Item</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                Recusandae est repellendus fuga illum earum dolorem voluptas 
+                                laudantium distinctio id, eaque ea perspiciatis quidem cupiditate 
+                                sit, voluptate quia optio consequatur deleniti.
+                            </p>
+                            <button>Read More ...</button>
+                        </div>
+                    </div>
+                </div>
+                <!--Оскільки два наступні блоки оформлені так само, копіюємо попередній і вставляємо-->
+                <div class="collection-item-outer">
+                    <div class="collection-item">
+                        <img src="images/profile.jpg" alt="List picture">
+                        <div class="collection-text">
+                            <h3>List Element Item List Element Item List Element Item</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                Recusandae est repellendus fuga illum earum dolorem voluptas 
+                                laudantium distinctio id, eaque ea perspiciatis quidem cupiditate 
+                                sit, voluptate quia optio consequatur deleniti.
+                            </p>
+                            <button>Read More ...</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="collection-item-outer">
+                    <div class="collection-item">
+                        <img src="images/profile.jpg" alt="List picture">
+                        <div class="collection-text">
+                            <h3>List Element Item List Element Item List Element Item</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                Recusandae est repellendus fuga illum earum dolorem voluptas 
+                                laudantium distinctio id, eaque ea perspiciatis quidem cupiditate 
+                                sit, voluptate quia optio consequatur deleniti.
+                            </p>
+                            <button>Read More ...</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--Частина з відео-->
+            <!--Частина з відео оформлена так само як і частина з фото, тільки замість тега img використовується тег video-->
+            <h2 class="collection-title">Video Collection <small>Visualize Quality</small></h2>
+
+            <div class="collections">
+                <div class="collection-item-outer">
+                    <div class="collection-item">
+                        <video controls>
+                            <source src="video/movie.mp4" type="video/mp4">
+                        </video>
+                        <div class="collection-text">
+                            <h3>List Element Item List Element Item List Element Item</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                Recusandae est repellendus fuga illum earum dolorem voluptas 
+                                laudantium distinctio id, eaque ea perspiciatis quidem cupiditate 
+                                sit, voluptate quia optio consequatur deleniti.
+                            </p>
+                            <button>Read More ...</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="collection-item-outer">
+                    <div class="collection-item">
+                        <video controls>
+                            <source src="video/movie.mp4" type="video/mp4">
+                        </video>
+                        <div class="collection-text">
+                            <h3>List Element Item List Element Item List Element Item</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                Recusandae est repellendus fuga illum earum dolorem voluptas 
+                                laudantium distinctio id, eaque ea perspiciatis quidem cupiditate 
+                                sit, voluptate quia optio consequatur deleniti.
+                            </p>
+                            <button>Read More ...</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="collection-item-outer">
+                    <div class="collection-item">
+                        <video controls>
+                            <source src="video/movie.mp4" type="video/mp4">
+                        </video>
+                        <div class="collection-text">
+                            <h3>List Element Item List Element Item List Element Item</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                                Recusandae est repellendus fuga illum earum dolorem voluptas 
+                                laudantium distinctio id, eaque ea perspiciatis quidem cupiditate 
+                                sit, voluptate quia optio consequatur deleniti.
+                            </p>
+                            <button>Read More ...</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!--footer складається з контейнера і звичайного параграфа-->
+    <footer class="footer">
+        <div class="container">
+            <p>Copyright © Example.com 2015</p>
+        </div>
+    </footer>
+
+</body>
+</html>
